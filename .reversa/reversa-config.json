@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "allowLegacyEdits": true,
+  "allowedPaths": ["docs/relatorio-diario-2026-12-01.pdf","docs/relatorio-2026-12-01.md","docs/relatorio-2026-12-02.md","docs/relatorio-diario-2026-12-02.pdf",
+    "site/src/**",
+    "site/public/**",
+    "site/scripts/prerender.mjs",
+    "site/index.html",
+    "site/package.json",
+    "site/package-lock.json",
+    "site/tsconfig.json",
+    "site/vite.config.ts",
+    "site/.gitignore"
+  ]
+}

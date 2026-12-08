@@ -1,0 +1,16 @@
+node_modules/
+.next/
+dist/
+.env
+.env.local
+.DS_Store
+
+site/node_modules/
+site/dist/
+site/.prerender/
+animata-main/
+animate-ui-main/
+motion-main/
+react-bits-main/
+three.js-dev/
+ui-main/
